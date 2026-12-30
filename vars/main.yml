@@ -2,7 +2,7 @@
 # vars file for duckdb
 duckdb_os: '{{ duckdb_os_map[ansible_facts["system"]] }}'
 duckdb_arch: '{{ duckdb_arch_map[ansible_facts["architecture"]] }}'
-duckdb_platform: '{{ duckdb_os }}-{{ duckdb_arch }}'
+duckdb_platform: '{{ duckdb_os }}-{{ duckdb_arch }}{{ duckdb_libc_suffix | default("") }}'
 duckdb_checksum: '{{ duckdb_checksums[duckdb_ver][duckdb_platform] }}'
 # 2.0.0 renamed duckdb_cli-*.zip to duckdb-cli-*.tar.gz
 duckdb_v2: '{{ duckdb_ver is version("2.0.0", ">=") }}'

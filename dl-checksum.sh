@@ -41,6 +41,12 @@ dlver () {
     fi
     dl $ver linux arm64 $archive_type $sep
     dl $ver linux amd64 $archive_type $sep
+    # musl builds, for Alpine, start at 1.5.0
+    if [ "$(printf '%s\n1.5.0\n' $ver | sort -V | head -n1)" = "1.5.0" ];
+    then
+        dl $ver linux arm64-musl $archive_type $sep
+        dl $ver linux amd64-musl $archive_type $sep
+    fi
     dl $ver osx universal $archive_type $sep
     dl $ver windows amd64 $archive_type $sep
 }
