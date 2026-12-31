@@ -1,0 +1,3 @@
+---
+# DuckDB publishes musl builds from 1.5.0 on
+duckdb_libc_suffix: -musl

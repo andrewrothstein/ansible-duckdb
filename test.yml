@@ -12,3 +12,8 @@
     - name: Output from 'duckdb --version'
       ansible.builtin.debug:
         msg: '{{ duckdb_test_output.stdout }}'
+    - name: Running a query
+      ansible.builtin.command: /usr/local/bin/duckdb -noheader -list -c 'select sum(i) from range(101) t(i)'
+      changed_when: false
+      register: duckdb_test_query
+      failed_when: duckdb_test_query.stdout != '5050'

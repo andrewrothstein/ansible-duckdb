@@ -89,6 +89,10 @@ duckdb_checksums:
     linux-arm64: sha256:31a541e71fc8426fb54f9f7996052cd13552bf3256855533966b318623fcf66d
     # https://github.com/duckdb/duckdb/releases/download/v1.5.0/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:179a481edf048dd1fef0f097d66933b4b5f5a5737d4034c645e415ec722c0292
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.0/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:28a7b2abe1dc5b92497f255904376c3838dcbd01c7dc27823b1691c2801fb535
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.0/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:efa1d916153e1ac6c2b9544825bb0774eba5336764572598032675b3a81cad1e
     # https://github.com/duckdb/duckdb/releases/download/v1.5.0/duckdb_cli-osx-universal.zip
     osx-universal: sha256:108e7a62e42286a0b6d88f49e1a792907f85c70d0ead350cc3cb69e59124038b
     # https://github.com/duckdb/duckdb/releases/download/v1.5.0/duckdb_cli-windows-amd64.zip
@@ -98,6 +102,10 @@ duckdb_checksums:
     linux-arm64: sha256:7b2c347da27309a3927e126b937277495932e9d28fc7687623561ae74521a493
     # https://github.com/duckdb/duckdb/releases/download/v1.5.1/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:7414b29d4e77ae833ff170a489a59b74331f96d3fde72aa3bb8437dedbcea180
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.1/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:af2fe7dc59980c0d5d274943157fa0e3fdc2f29057754fa0b6d60fa7eb87a282
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.1/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:9ec8408f4dbcafff0744c50e2776071ca444f2acb174a011e3d74b7399636343
     # https://github.com/duckdb/duckdb/releases/download/v1.5.1/duckdb_cli-osx-universal.zip
     osx-universal: sha256:fa6bddb0e1ce80cb0ea40201b8f5fc1a28693b2a2aec3295ed4cfc41b770485d
     # https://github.com/duckdb/duckdb/releases/download/v1.5.1/duckdb_cli-windows-amd64.zip
@@ -107,6 +115,10 @@ duckdb_checksums:
     linux-arm64: sha256:28b15a8d78e6df62f6ec43da6b0e6397dcd28e25ab93d847df3c5c97f59375f5
     # https://github.com/duckdb/duckdb/releases/download/v1.5.2/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:fc9145affabca627431e73ddaf6b8117e5c192692480c13886f227be202d5d15
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.2/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:97c65508df7490f27ea9c71e4fe425e74d0a85240effce9e37c2fae59799125b
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.2/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:3ab49ec4d8e9ca4ddd23ce7a58dddd90444f90ab55cd36a93cc009999865448e
     # https://github.com/duckdb/duckdb/releases/download/v1.5.2/duckdb_cli-osx-universal.zip
     osx-universal: sha256:de789904e1b0b5f305d31b88a6fd8bd4f6ed3f63a00d95f8c7a2559a0995a2f1
     # https://github.com/duckdb/duckdb/releases/download/v1.5.2/duckdb_cli-windows-amd64.zip
@@ -116,6 +128,10 @@ duckdb_checksums:
     linux-arm64: sha256:5e2399428793642e994f1584c47d49f4c58b7b4ec2297ea4a522353a6c553835
     # https://github.com/duckdb/duckdb/releases/download/v1.5.3/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:35caef1fecbc8d7e2c07de4fd2cdefc5189ec9ba9e1cca228fb1a1c48cc52a8a
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.3/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:d2bf2af44d09111983e5a65bb2f6199c3fdc50745fa4f328b32510a8b07429da
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.3/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:9a394e4b73c67e7d35716480420161e9104e9229719a2df749cb55f533b0db67
     # https://github.com/duckdb/duckdb/releases/download/v1.5.3/duckdb_cli-osx-universal.zip
     osx-universal: sha256:ae799f106aca1bb740b0406448f13ba91558d59197475cb6a0f349db6e17721a
     # https://github.com/duckdb/duckdb/releases/download/v1.5.3/duckdb_cli-windows-amd64.zip
@@ -125,6 +141,10 @@ duckdb_checksums:
     linux-arm64: sha256:377f03fb9f17ab5a78f28f829cbfcb5333da8ab3c2d0788f27694f81df77ed29
     # https://github.com/duckdb/duckdb/releases/download/v1.5.4/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:1f2fa724fb054b3dbe1a9cbd13de5b76997d850e7087ec762ba88db04e0180cf
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.4/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:4ec3968b821a0a7e5d28a054b5e12097cc5f7448a240ac1f47f7e6442dd486be
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.4/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:8a2f3ecb97d18e72fcdec04c546cb7860934a0f898b04d285f2dbee04376a918
     # https://github.com/duckdb/duckdb/releases/download/v1.5.4/duckdb_cli-osx-universal.zip
     osx-universal: sha256:c5d8cb60d7d5ceb6bb94fce5ae4a17cc816db19c21b6bb5e0d2348b3b2240359
     # https://github.com/duckdb/duckdb/releases/download/v1.5.4/duckdb_cli-windows-amd64.zip
@@ -134,6 +154,10 @@ duckdb_checksums:
     linux-arm64: sha256:02163197027a42149147364d31fa67cac82108517a4be43304a1cc226eaef07a
     # https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:08c0ca117111fcede14239d0093792352befdc174218c344d232c13279643d05
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:520e4a9024be2f5bd2dafd84b806740c0544e4b47412291f200bd739a5b0f7ff
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:4261fe20bab47d92742d5e21eee979e9e81548442985b9e3327725e1f755c910
     # https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-osx-universal.zip
     osx-universal: sha256:7a4bc3a93f7f92f5b40cd09c21afaf98e415c6cb9d9170064993782e779f4115
     # https://github.com/duckdb/duckdb/releases/download/v1.5.5/duckdb_cli-windows-amd64.zip
@@ -143,6 +167,10 @@ duckdb_checksums:
     linux-arm64: sha256:c544e92c9b7c31fc53c2139802cabd8e2d1b2b3e3f933117f31611239c1402db
     # https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-linux-amd64.zip
     linux-amd64: sha256:6e89deac1ebbc36eed0291caf8b567b030c7b86ac35998f71854e22b3c5d5e2f
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-linux-arm64-musl.zip
+    linux-arm64-musl: sha256:70f55385c1d42bc34c8865f4d5c606215545cb38c03a4c86a87f17d17773a3a3
+    # https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-linux-amd64-musl.zip
+    linux-amd64-musl: sha256:c8f8080a292a80f8f2066a3d27123d8d448ace1ab0bcb0819a104fb44f1f12de
     # https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-osx-universal.zip
     osx-universal: sha256:80a80c68736bd7dea53e8b02447e9759db0c8596ea156476ba396c44f54c5810
     # https://github.com/duckdb/duckdb/releases/download/v1.5.6/duckdb_cli-windows-amd64.zip
@@ -152,6 +180,10 @@ duckdb_checksums:
     linux-arm64: sha256:859e1875d2a9515fbb4bf8871061437a14af82320da68c753f094c4b776348fe
     # https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-linux-amd64.tar.gz
     linux-amd64: sha256:c6507206baf7793c6013dbd82368469a45f20dc0e17a6f92f204602f652ed2bc
+    # https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:59aee3049c335917307f5df1b3722af1335fef99199dc89e8064d1b2838620c7
+    # https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:3285e4083a79955b0606ab799ebc1493087307cdc76b4827308b1a4dcdb371c9
     # https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-osx-universal.tar.gz
     osx-universal: sha256:8a8f67e7c7f7d1392fa63ba3971948391392fe2a25fca63e7008e33c50beb4c2
     # https://github.com/duckdb/duckdb/releases/download/v2.0.0/duckdb-cli-windows-amd64.tar.gz
@@ -161,6 +193,10 @@ duckdb_checksums:
     linux-arm64: sha256:84e37891fcc45c887e30220f51a4914995cd8174139e87f8efd311ac83c956a7
     # https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64.tar.gz
     linux-amd64: sha256:b676268be4d39e4e41a904442c9796c9914e645cc085c7505f048f2c992b5eca
+    # https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-arm64-musl.tar.gz
+    linux-arm64-musl: sha256:70b9c629688ba8a76e15021b4b9e2ee5687e04d835d2d2f14367ea698bcca913
+    # https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64-musl.tar.gz
+    linux-amd64-musl: sha256:a4b71ca703c143b1ee198a1d2d4c49778fc6660157098782acb94973a3ebcea1
     # https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-osx-universal.tar.gz
     osx-universal: sha256:9d6ea079e8c3b5698f559fc64e7e5e43dd21a51e8a618b29b18de4716299ca40
     # https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-windows-amd64.tar.gz
